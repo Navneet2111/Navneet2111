@@ -29,7 +29,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Developer** with **<!-- EXPERIENCE_START -->2 years 9 months<!-- EXPERIENCE_END -->** of professional experience, currently working at **Zeksta Technology, Bangalore**.
+I'm a **Full Stack Developer** with **<!-- EXPERIENCE_START -->2 years 10 months<!-- EXPERIENCE_END -->** of professional experience, currently working at **Zeksta Technology, Bangalore**.
 
 I specialize in building modern, responsive, and scalable web applications with a strong foundation in frontend engineering, user experience, and clean architecture.
 
